@@ -22,3 +22,4 @@ function validasiJadwal(tanggalMulai, tanggalSelesai) {
 console.log(
     validasiJadwal("2026-12-05", "2026-12-06")
 );
+module.exports = validasiJadwal;
