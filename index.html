@@ -4,43 +4,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peminjaman Ruang Kampus</title>
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 300px;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
-    <h1>Sistem Peminjaman Ruang Kampus</h1>
-    <p>Selamat datang di aplikasi peminjaman ruang.</p>
-
-    <h2>Menu</h2>
-    <ul>
-        <li>Daftar Ruang</li>
-        <li>Pengajuan Peminjaman</li>
-        <li>Status Pengajuan</li>
-    </ul>
-
-    <h2>Form Pengajuan Peminjaman</h2>
-
-    <form>
-        <label>Nama Mahasiswa</label>
-        <input type="text" placeholder="Masukkan nama">
-
-        <br><br>
-
-        <label>Nama Ruang</label>
-        <select>
-            <option>Ruang 101</option>
-            <option>Ruang 202</option>
-            <option>Laboratorium 1</option>
-        </select>
-
-        <br><br>
-
-        <label>Tanggal Peminjaman</label>
-        <input type="date">
-
-        <br><br>
-
-        <button type="submit">Ajukan Peminjaman</button>
-    </form>
-
+    <div class="login">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
 </body>
 </html>
